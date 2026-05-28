@@ -1,0 +1,18 @@
+# Ignore virtual environment files
+YT/Lib/
+YT/Scripts/
+YT/Include/
+YT/pyvenv.cfg
+YT/*.exe
+YT/*.dll
+YT/*.pyd
+YT/*.pdb
+YT/*.lib
+
+# Ignore Python caches
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore other virtualenvs
+.venv/
